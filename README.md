@@ -17,14 +17,10 @@
  npm run dev
 
 ##Screenshots Checks For Different Status Codes
- ###Status 200
-   ####![GET all tasks](screenshot/status200.png)
+   ![GET all tasks](screenshot/status200.png)
 
- ##Status 201
    ![Create a task](screenshot/status201.png)
 
- ##Status 400
    ![Validation Error](screenshot/status400.png)
 
- ##Status 404
    ![Task not found](screenshot/status404.png)
