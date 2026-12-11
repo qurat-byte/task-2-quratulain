@@ -17,8 +17,8 @@
  npm run dev
 
 ##Screenshots Checks For Different Status Codes
- ##Status 200
-   ![GET all tasks](screenshot/status200.png)
+ ###Status 200
+   ####![GET all tasks](screenshot/status200.png)
 
  ##Status 201
    ![Create a task](screenshot/status201.png)
